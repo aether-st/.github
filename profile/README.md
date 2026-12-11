@@ -7,7 +7,7 @@
   **Продукты для бизнеса, безопасности и игр — с инженерной дисциплиной и душой**
 
   ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-  ![Products](https://img.shields.io/badge/Products-3-blueviolet?style=for-the-badge)
+  ![Products](https://img.shields.io/badge/Products-5-blueviolet?style=for-the-badge)
   ![Tests%20%26%20CI](https://img.shields.io/badge/Every%20release-Tests%20%26%20CI-informational?style=for-the-badge)
 
 </div>
@@ -45,6 +45,23 @@ SQLite в режиме WAL, пройденный аудит безопаснос
 Веб-приложение для инвентаризации сети: устройства и порты, проверка известных уязвимостей,
 история сканов, отчёты в JSON, HTML, XLSX и PDF, уведомления в Telegram, автосканирование по расписанию.
 Опенсорс, MIT. **Бета.** · [Репозиторий](https://github.com/aether-st/aether-sentinel-web)
+
+### 🎮 [PURGATORY](https://ishiraa.itch.io/purgatory) — хардкорный рогалик
+
+Мрачный pixel-art рогалик в духе Dark Souls и Brotato: рыцарь в Чистилище, безжалостные противники,
+прокачка и смерть как часть прогресса. Godot 4, Windows и Linux.
+
+**Статус:** играбельная сборка · [**Играть на itch.io**](https://ishiraa.itch.io/purgatory)
+
+### 🌐 Ghost Browser — анонимный браузер (в разработке)
+
+Браузер со встроенным Tor: история, кэш и куки уничтожаются автоматически, приватность в один клик.
+Python, PySide6, Tor. Репозиторий откроем к релизу.
+
+---
+
+**Проекты основателя** — учебные и архивные работы (BIOS Backup, Anti-Theft, список демо-ключей) —
+в профиле [sima-lang](https://github.com/sima-lang).
 
 ---
 
