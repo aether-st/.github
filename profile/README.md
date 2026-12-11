@@ -123,6 +123,7 @@ SQLite в режиме WAL, пройденный аудит безопаснос
 
 - 💬 **Telegram: [@Ish1ra](https://t.me/Ish1ra)** — быстрее всего, по любым вопросам: покупка, поддержка, сотрудничество
 - ✉️ Почта: **simayory74@gmail.com**
+- 🌐 Сайт студии: **[aether-st.github.io](https://aether-st.github.io/)** — продукты, стек, контакты
 - 🌐 Портфолио основателя: **[sima-lang.github.io](https://sima-lang.github.io/)**
 
 <div align="center">
