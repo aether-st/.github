@@ -7,7 +7,7 @@
   **Продукты для бизнеса, приватности и игр — с инженерной дисциплиной и душой**
 
   ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-  ![Products](https://img.shields.io/badge/Products-5-blueviolet?style=for-the-badge)
+  ![Products](https://img.shields.io/badge/Products-6-blueviolet?style=for-the-badge)
   ![Tests%20%26%20CI](https://img.shields.io/badge/Every%20release-Tests%20%26%20CI-informational?style=for-the-badge)
 
   <sub>Наш символ — <b>Стигмата</b>: метка на каждом проекте, знак того, что за строчками стоит инженерная мысль.</sub>
@@ -76,6 +76,20 @@ SQLite в режиме WAL, пройденный аудит безопаснос
 
 ---
 
+### 🌍 [GitHub RU Translator](https://github.com/aether-st/github-ru-translator) — GitHub по-русски
+
+<img src="assets/ru-translator.png" alt="GitHub RU Translator — README на русском прямо на странице" width="100%">
+
+Расширение для Firefox и Chrome: переводит README, issue, pull request'ы и комментарии прямо
+на странице. Движок — собственный словарь на **782 слова и 135 словосочетаний**: без сети,
+моделей и `chrome.offscreen`, поэтому одинаково работает в обоих браузерах. Форматирование
+Markdown и блоки кода не ломаются, а оригинал и перевод переключаются одним кликом.
+
+**Опенсорс, MIT** · 144 автотеста и CI · [**Скачать сборку**](https://github.com/aether-st/github-ru-translator/releases/latest) ·
+[Репозиторий](https://github.com/aether-st/github-ru-translator)
+
+---
+
 ### 🌐 Ghost Browser — браузер, в котором вас почти не видно
 
 Это не «приватный режим» и не очередной Chromium с выключенными трекерами. Ghost гонит трафик
@@ -114,6 +128,7 @@ SQLite в режиме WAL, пройденный аудит безопаснос
 | 🔐 **Приватность и безопасность** | Анонимность в сети, аудит, поиск уязвимостей, мониторинг |
 | 🤖 **Искусственный интеллект** | ИИ-агенты, интеграция LLM, автоматизация рутины |
 | ⚔️ **GameDev** | Игры на Godot, геймдизайн, левел-дизайн |
+| 🛠️ **Инструменты** | Расширения для браузера и утилиты, которые убирают рутину |
 
 **Как мы работаем.** Каждый выпускаемый продукт проходит автотесты и CI, а критичные для денег,
 данных и приватности места — отдельный аудит. ИИ мы используем как ускоритель: он берёт рутину,
