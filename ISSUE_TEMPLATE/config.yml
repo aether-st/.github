@@ -1,8 +1,0 @@
-blank_issues_enabled: true
-contact_links:
-  - name: 💬 Быстрый вопрос в Telegram
-    url: https://t.me/Ish1ra
-    about: Если не уверены, что это баг, или нужен совет по установке
-  - name: 🔐 Уязвимость
-    url: https://github.com/aether-st/.github/blob/main/SECURITY.md
-    about: О проблемах безопасности пишите приватно, а не в issues
